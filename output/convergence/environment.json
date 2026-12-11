@@ -1,0 +1,39 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "x86_64",
+  "matplotlib": "3.10.8",
+  "date": "2026-12-11 20:31",
+  "graph": "G(60,0.2)",
+  "n": 60,
+  "m": 338,
+  "graph_seed": 2,
+  "target_k": 5,
+  "params": {
+    "population_size": 40,
+    "generations": 200,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.08,
+    "elitism": 2,
+    "tournament_size": 3,
+    "local_search_probability": 0.5,
+    "local_search_moves": 25,
+    "tabu_tenure": 8,
+    "time_limit": 2.0
+  },
+  "runs_per_algorithm": 10,
+  "traced_memory": true,
+  "seeds": [
+    20261207,
+    20261208,
+    20261209,
+    20261210,
+    20261211,
+    20261212,
+    20261213,
+    20261214,
+    20261215,
+    20261216
+  ],
+  "aggregation": "Best-so-far, last value held after stopping; time axis starts after all initial populations are scored."
+}

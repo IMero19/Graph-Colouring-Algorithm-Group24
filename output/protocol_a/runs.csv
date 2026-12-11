@@ -1,0 +1,64 @@
+protocol,graph,n,m,target_k,algorithm,colours,conflicts,valid,time_s,steps,evaluations,tabu_moves,proven_optimal,status,source,k,seed,lower_bound,upper_bound,memory_mb,colouring,success
+A,myciel3,11,20,4,Backtracking,4,0,True,0.001311,26,0,0,True,optimal,dsatur,,,2,4,0.0038,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.382909,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261207,2,4,0.0518,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.388971,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261208,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.367713,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261209,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.334805,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261210,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.379112,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261211,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.321886,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261212,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.356851,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261213,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.363874,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261214,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.322282,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261215,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,GA,4,0,True,0.326954,200,7640,0,False,stopped: no 3-colouring found,dsatur,,20261216,2,4,0.0482,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000148,44,1731,20942,False,time limit,dsatur,,20261207,2,4,0.0293,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000062,46,1805,22467,False,time limit,dsatur,,20261208,2,4,0.0287,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000051,47,1855,22599,False,time limit,dsatur,,20261209,2,4,0.0289,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000131,47,1840,21942,False,time limit,dsatur,,20261210,2,4,0.0286,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000072,46,1809,22540,False,time limit,dsatur,,20261211,2,4,0.0287,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000072,50,1963,24194,False,time limit,dsatur,,20261212,2,4,0.0294,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.00017,50,1964,23954,False,time limit,dsatur,,20261213,2,4,0.0294,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000092,51,1986,24026,False,time limit,dsatur,,20261214,2,4,0.0294,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000073,51,2015,25021,False,time limit,dsatur,,20261215,2,4,0.0295,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel3,11,20,4,MA,4,0,True,1.000218,47,1860,22221,False,time limit,dsatur,,20261216,2,4,0.0285,1 0 1 2 0 1 2 1 2 3 0,True
+A,myciel4,23,71,5,Backtracking,5,0,True,0.036746,895,0,0,True,optimal,dsatur,,,2,5,0.0192,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.519463,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261207,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.485304,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261208,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.482641,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261209,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.483015,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261210,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.598362,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261211,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.608157,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261212,2,5,0.0739,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.569945,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261213,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.513561,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261214,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.572997,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261215,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,GA,5,0,True,0.562118,200,7640,0,False,stopped: no 4-colouring found,dsatur,,20261216,2,5,0.074,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000124,30,1198,14953,False,time limit,dsatur,,20261207,2,5,0.0395,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000126,33,1296,15710,False,time limit,dsatur,,20261208,2,5,0.0378,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000058,33,1311,16492,False,time limit,dsatur,,20261209,2,5,0.0373,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000147,31,1251,14118,False,time limit,dsatur,,20261210,2,5,0.037,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000077,32,1261,14538,False,time limit,dsatur,,20261211,2,5,0.0372,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000136,36,1414,16827,False,time limit,dsatur,,20261212,2,5,0.0378,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000072,33,1309,15678,False,time limit,dsatur,,20261213,2,5,0.0375,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.00017,33,1315,15326,False,time limit,dsatur,,20261214,2,5,0.0378,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000056,28,1117,13476,False,time limit,dsatur,,20261215,2,5,0.0363,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel4,23,71,5,MA,5,0,True,1.000139,31,1246,15228,False,time limit,dsatur,,20261216,2,5,0.037,2 1 2 1 3 0 0 0 0 0 1 2 1 2 1 3 2 3 2 4 3 1 0,True
+A,myciel5,47,236,6,Backtracking,6,0,True,1.000156,10422,0,0,False,time limit,dsatur,,,2,6,1.1385,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.70783,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261207,2,6,0.1257,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.649729,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261208,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.677676,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261209,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.641651,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261210,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.608014,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261211,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.639787,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261212,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.60042,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261213,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.643126,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261214,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.667614,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261215,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,GA,6,0,True,0.654347,200,7640,0,False,stopped: no 5-colouring found,dsatur,,20261216,2,6,0.1256,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000089,15,626,7375,False,time limit,dsatur,,20261207,2,6,0.0615,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000071,16,683,8197,False,time limit,dsatur,,20261208,2,6,0.0532,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000174,16,664,8032,False,time limit,dsatur,,20261209,2,6,0.0532,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000148,19,798,9073,False,time limit,dsatur,,20261210,2,6,0.0551,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.00019,17,686,8153,False,time limit,dsatur,,20261211,2,6,0.0541,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.00063,12,504,5604,False,time limit,dsatur,,20261212,2,6,0.0511,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000239,14,608,7033,False,time limit,dsatur,,20261213,2,6,0.0528,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000067,16,673,7671,False,time limit,dsatur,,20261214,2,6,0.0539,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000168,20,818,9584,False,time limit,dsatur,,20261215,2,6,0.0542,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True
+A,myciel5,47,236,6,MA,6,0,True,1.000142,16,680,7728,False,time limit,dsatur,,20261216,2,6,0.0527,3 0 3 0 4 1 1 1 1 1 2 3 0 3 0 4 3 0 3 0 4 0 1 2 2 2 2 2 1 1 1 1 1 2 2 2 2 2 2 3 4 3 5 4 2 1 0,True

@@ -1,0 +1,4230 @@
+[
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 0,
+    "mean_best_conflicts": 51.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 1,
+    "mean_best_conflicts": 50,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 2,
+    "mean_best_conflicts": 47.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 3,
+    "mean_best_conflicts": 46.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 4,
+    "mean_best_conflicts": 44.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 5,
+    "mean_best_conflicts": 43.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 6,
+    "mean_best_conflicts": 42.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 7,
+    "mean_best_conflicts": 41.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 8,
+    "mean_best_conflicts": 40.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 9,
+    "mean_best_conflicts": 39.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 10,
+    "mean_best_conflicts": 39.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 11,
+    "mean_best_conflicts": 38.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 12,
+    "mean_best_conflicts": 38.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 13,
+    "mean_best_conflicts": 37.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 14,
+    "mean_best_conflicts": 36.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 15,
+    "mean_best_conflicts": 36.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 16,
+    "mean_best_conflicts": 36.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 17,
+    "mean_best_conflicts": 36.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 18,
+    "mean_best_conflicts": 35.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 19,
+    "mean_best_conflicts": 35.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 20,
+    "mean_best_conflicts": 34.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 21,
+    "mean_best_conflicts": 34.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 22,
+    "mean_best_conflicts": 34.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 23,
+    "mean_best_conflicts": 33.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 24,
+    "mean_best_conflicts": 33.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 25,
+    "mean_best_conflicts": 33.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 26,
+    "mean_best_conflicts": 33.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 27,
+    "mean_best_conflicts": 32.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 28,
+    "mean_best_conflicts": 31.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 29,
+    "mean_best_conflicts": 31.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 30,
+    "mean_best_conflicts": 31,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 31,
+    "mean_best_conflicts": 31,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 32,
+    "mean_best_conflicts": 30.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 33,
+    "mean_best_conflicts": 30.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 34,
+    "mean_best_conflicts": 30.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 35,
+    "mean_best_conflicts": 30.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 36,
+    "mean_best_conflicts": 30.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 37,
+    "mean_best_conflicts": 30.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 38,
+    "mean_best_conflicts": 29.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 39,
+    "mean_best_conflicts": 29.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 40,
+    "mean_best_conflicts": 28.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 41,
+    "mean_best_conflicts": 28.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 42,
+    "mean_best_conflicts": 28.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 43,
+    "mean_best_conflicts": 28.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 44,
+    "mean_best_conflicts": 27.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 45,
+    "mean_best_conflicts": 27.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 46,
+    "mean_best_conflicts": 27.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 47,
+    "mean_best_conflicts": 27.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 48,
+    "mean_best_conflicts": 27.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 49,
+    "mean_best_conflicts": 27.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 50,
+    "mean_best_conflicts": 27.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 51,
+    "mean_best_conflicts": 27.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 52,
+    "mean_best_conflicts": 27.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 53,
+    "mean_best_conflicts": 27.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 54,
+    "mean_best_conflicts": 27.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 55,
+    "mean_best_conflicts": 27.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 56,
+    "mean_best_conflicts": 26.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 57,
+    "mean_best_conflicts": 26.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 58,
+    "mean_best_conflicts": 26.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 59,
+    "mean_best_conflicts": 26.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 60,
+    "mean_best_conflicts": 26.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 61,
+    "mean_best_conflicts": 26.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 62,
+    "mean_best_conflicts": 26.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 63,
+    "mean_best_conflicts": 26.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 64,
+    "mean_best_conflicts": 25.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 65,
+    "mean_best_conflicts": 25.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 66,
+    "mean_best_conflicts": 25.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 67,
+    "mean_best_conflicts": 25.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 68,
+    "mean_best_conflicts": 25.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 69,
+    "mean_best_conflicts": 25.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 70,
+    "mean_best_conflicts": 25.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 71,
+    "mean_best_conflicts": 25,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 72,
+    "mean_best_conflicts": 25,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 73,
+    "mean_best_conflicts": 25,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 74,
+    "mean_best_conflicts": 25,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 75,
+    "mean_best_conflicts": 25,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 76,
+    "mean_best_conflicts": 25,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 77,
+    "mean_best_conflicts": 24.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 78,
+    "mean_best_conflicts": 24.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 79,
+    "mean_best_conflicts": 24.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 80,
+    "mean_best_conflicts": 24.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 81,
+    "mean_best_conflicts": 24.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 82,
+    "mean_best_conflicts": 24.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 83,
+    "mean_best_conflicts": 24.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 84,
+    "mean_best_conflicts": 24.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 85,
+    "mean_best_conflicts": 24.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 86,
+    "mean_best_conflicts": 24.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 87,
+    "mean_best_conflicts": 24,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 88,
+    "mean_best_conflicts": 23.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 89,
+    "mean_best_conflicts": 23.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 90,
+    "mean_best_conflicts": 23.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 91,
+    "mean_best_conflicts": 23.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 92,
+    "mean_best_conflicts": 23.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 93,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 94,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 95,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 96,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 97,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 98,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 99,
+    "mean_best_conflicts": 23,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 100,
+    "mean_best_conflicts": 23,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 101,
+    "mean_best_conflicts": 23,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 102,
+    "mean_best_conflicts": 22.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 103,
+    "mean_best_conflicts": 22.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 104,
+    "mean_best_conflicts": 22.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 105,
+    "mean_best_conflicts": 22.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 106,
+    "mean_best_conflicts": 22.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 107,
+    "mean_best_conflicts": 22.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 108,
+    "mean_best_conflicts": 22.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 109,
+    "mean_best_conflicts": 22.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 110,
+    "mean_best_conflicts": 22.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 111,
+    "mean_best_conflicts": 22.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 112,
+    "mean_best_conflicts": 22.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 113,
+    "mean_best_conflicts": 22,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 114,
+    "mean_best_conflicts": 21.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 115,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 116,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 117,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 118,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 119,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 120,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 121,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 122,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 123,
+    "mean_best_conflicts": 21.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 124,
+    "mean_best_conflicts": 21.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 125,
+    "mean_best_conflicts": 21.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 126,
+    "mean_best_conflicts": 21.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 127,
+    "mean_best_conflicts": 21.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 128,
+    "mean_best_conflicts": 21.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 129,
+    "mean_best_conflicts": 21,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 130,
+    "mean_best_conflicts": 21,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 131,
+    "mean_best_conflicts": 20.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 132,
+    "mean_best_conflicts": 20.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 133,
+    "mean_best_conflicts": 20.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 134,
+    "mean_best_conflicts": 20.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 135,
+    "mean_best_conflicts": 20.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 136,
+    "mean_best_conflicts": 20.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 137,
+    "mean_best_conflicts": 20.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 138,
+    "mean_best_conflicts": 20.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 139,
+    "mean_best_conflicts": 20.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 140,
+    "mean_best_conflicts": 20.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 141,
+    "mean_best_conflicts": 20.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 142,
+    "mean_best_conflicts": 20.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 143,
+    "mean_best_conflicts": 20.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 144,
+    "mean_best_conflicts": 20.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 145,
+    "mean_best_conflicts": 20.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 146,
+    "mean_best_conflicts": 20.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 147,
+    "mean_best_conflicts": 20.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 148,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 149,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 150,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 151,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 152,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 153,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 154,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 155,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 156,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 157,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 158,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 159,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 160,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 161,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 162,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 163,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 164,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 165,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 166,
+    "mean_best_conflicts": 19.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 167,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 168,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 169,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 170,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 171,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 172,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 173,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 174,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 175,
+    "mean_best_conflicts": 19.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 176,
+    "mean_best_conflicts": 19.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 177,
+    "mean_best_conflicts": 19.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 178,
+    "mean_best_conflicts": 19.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 179,
+    "mean_best_conflicts": 19.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 180,
+    "mean_best_conflicts": 19.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 181,
+    "mean_best_conflicts": 19.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 182,
+    "mean_best_conflicts": 19.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 183,
+    "mean_best_conflicts": 19.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 184,
+    "mean_best_conflicts": 19.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 185,
+    "mean_best_conflicts": 19.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 186,
+    "mean_best_conflicts": 19.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 187,
+    "mean_best_conflicts": 19.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 188,
+    "mean_best_conflicts": 19.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 189,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 190,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 191,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 192,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 193,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 194,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 195,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 196,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 197,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 198,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 199,
+    "mean_best_conflicts": 19,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "generation",
+    "position": 200,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.002282390999994277,
+    "mean_best_conflicts": 51,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.02,
+    "mean_best_conflicts": 39.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.04,
+    "mean_best_conflicts": 35,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.06,
+    "mean_best_conflicts": 31.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.08,
+    "mean_best_conflicts": 29.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.1,
+    "mean_best_conflicts": 27.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.12,
+    "mean_best_conflicts": 26.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.14,
+    "mean_best_conflicts": 25.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.16,
+    "mean_best_conflicts": 24.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.18,
+    "mean_best_conflicts": 23.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.2,
+    "mean_best_conflicts": 23.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.22,
+    "mean_best_conflicts": 22.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.24,
+    "mean_best_conflicts": 21.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.26,
+    "mean_best_conflicts": 21.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.28,
+    "mean_best_conflicts": 20.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.3,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.32,
+    "mean_best_conflicts": 19.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.34,
+    "mean_best_conflicts": 19.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.36,
+    "mean_best_conflicts": 19.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.38,
+    "mean_best_conflicts": 19.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.4,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.42,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.44,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.46,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.48,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.5,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.52,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.54,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.56,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.58,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.6,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.62,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.64,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.66,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.68,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.7,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.72,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.74,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.76,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.78,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.8,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.82,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.84,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.86,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.88,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.9,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.92,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.94,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.96,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 0.98,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.0,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.02,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.04,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.06,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.08,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.1,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.12,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.14,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.16,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.18,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.2,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.22,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.24,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.26,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.28,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.3,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.32,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.34,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.36,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.38,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.4,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.42,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.44,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.46,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.48,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.5,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.52,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.54,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.56,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.58,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.6,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.62,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.64,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.66,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.68,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.7,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.72,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.74,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.76,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.78,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.8,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.82,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.84,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.86,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.88,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.9,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.92,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.94,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.96,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 1.98,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "GA",
+    "axis": "elapsed_s",
+    "position": 2.0,
+    "mean_best_conflicts": 18.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 0,
+    "mean_best_conflicts": 51.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 1,
+    "mean_best_conflicts": 7,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 2,
+    "mean_best_conflicts": 3.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 3,
+    "mean_best_conflicts": 2.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 4,
+    "mean_best_conflicts": 2.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 5,
+    "mean_best_conflicts": 1.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 6,
+    "mean_best_conflicts": 1.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 7,
+    "mean_best_conflicts": 0.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 8,
+    "mean_best_conflicts": 0.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 9,
+    "mean_best_conflicts": 0.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 10,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 11,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 12,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 13,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 14,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 15,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 16,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 17,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 18,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 19,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 20,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 21,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 22,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 23,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 24,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 25,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 26,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 27,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 28,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 29,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 30,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 31,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 32,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 33,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 34,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 35,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 36,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 37,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 38,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 39,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 40,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 41,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 42,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 43,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 44,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 45,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 46,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 47,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 48,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 49,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 50,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 51,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 52,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 53,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 54,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 55,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 56,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 57,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 58,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 59,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 60,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 61,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 62,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 63,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 64,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 65,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 66,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 67,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 68,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 69,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 70,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 71,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 72,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 73,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 74,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 75,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 76,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 77,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 78,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 79,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 80,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 81,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 82,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 83,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 84,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 85,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 86,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 87,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 88,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 89,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 90,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 91,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 92,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 93,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 94,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 95,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 96,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 97,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 98,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 99,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 100,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 101,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 102,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 103,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 104,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 105,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 106,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 107,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 108,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 109,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 110,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 111,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 112,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 113,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 114,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 115,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 116,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 117,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 118,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 119,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 120,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 121,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 122,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 123,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 124,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 125,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 126,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 127,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 128,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 129,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 130,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 131,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 132,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 133,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 134,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 135,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 136,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 137,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 138,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 139,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 140,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 141,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 142,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 143,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 144,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 145,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 146,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 147,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 148,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 149,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 150,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 151,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 152,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 153,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 154,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 155,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 156,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 157,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 158,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 159,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 160,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 161,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 162,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 163,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 164,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 165,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 166,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 167,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 168,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 169,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 170,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 171,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 172,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 173,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 174,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 175,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 176,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 177,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 178,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 179,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 180,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 181,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 182,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 183,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 184,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 185,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 186,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 187,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 188,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 189,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 190,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 191,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 192,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 193,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 194,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 195,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 196,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 197,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 198,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 199,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "generation",
+    "position": 200,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.002282390999994277,
+    "mean_best_conflicts": 51.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.02,
+    "mean_best_conflicts": 10.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.04,
+    "mean_best_conflicts": 9.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.06,
+    "mean_best_conflicts": 8.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.08,
+    "mean_best_conflicts": 7.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.1,
+    "mean_best_conflicts": 7.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.12,
+    "mean_best_conflicts": 5.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.14,
+    "mean_best_conflicts": 4.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.16,
+    "mean_best_conflicts": 4.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.18,
+    "mean_best_conflicts": 3.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.2,
+    "mean_best_conflicts": 2.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.22,
+    "mean_best_conflicts": 2.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.24,
+    "mean_best_conflicts": 2.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.26,
+    "mean_best_conflicts": 2.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.28,
+    "mean_best_conflicts": 2.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.3,
+    "mean_best_conflicts": 2.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.32,
+    "mean_best_conflicts": 2.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.34,
+    "mean_best_conflicts": 2.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.36,
+    "mean_best_conflicts": 2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.38,
+    "mean_best_conflicts": 1.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.4,
+    "mean_best_conflicts": 1.5,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.42,
+    "mean_best_conflicts": 1.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.44,
+    "mean_best_conflicts": 1.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.46,
+    "mean_best_conflicts": 1.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.48,
+    "mean_best_conflicts": 1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.5,
+    "mean_best_conflicts": 0.9,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.52,
+    "mean_best_conflicts": 0.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.54,
+    "mean_best_conflicts": 0.8,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.56,
+    "mean_best_conflicts": 0.7,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.58,
+    "mean_best_conflicts": 0.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.6,
+    "mean_best_conflicts": 0.6,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.62,
+    "mean_best_conflicts": 0.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.64,
+    "mean_best_conflicts": 0.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.66,
+    "mean_best_conflicts": 0.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.68,
+    "mean_best_conflicts": 0.4,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.7,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.72,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.74,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.76,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.78,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.8,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.82,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.84,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.86,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.88,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.9,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.92,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.94,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.96,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 0.98,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.0,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.02,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.04,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.06,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.08,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.1,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.12,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.14,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.16,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.18,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.2,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.22,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.24,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.26,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.28,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.3,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.32,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.34,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.36,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.38,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.4,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.42,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.44,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.46,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.48,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.5,
+    "mean_best_conflicts": 0.3,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.52,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.54,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.56,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.58,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.6,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.62,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.64,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.66,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.68,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.7,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.72,
+    "mean_best_conflicts": 0.2,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.74,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.76,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.78,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.8,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.82,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.84,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.86,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.88,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.9,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.92,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.94,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.96,
+    "mean_best_conflicts": 0.1,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 1.98,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  },
+  {
+    "algorithm": "MA",
+    "axis": "elapsed_s",
+    "position": 2.0,
+    "mean_best_conflicts": 0,
+    "runs": 10
+  }
+]

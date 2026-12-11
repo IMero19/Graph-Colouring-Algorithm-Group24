@@ -1,0 +1,21 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 9, GenuineIntel",
+  "seeds": "20261207..20261216",
+  "date": "2026-12-11 18:02",
+  "time_limit": 2.0,
+  "params": {
+    "population_size": 40,
+    "generations": 200,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.08,
+    "elitism": 2,
+    "tournament_size": 3,
+    "local_search_probability": 0.5,
+    "local_search_moves": 25,
+    "tabu_tenure": 8,
+    "time_limit": 2.0
+  },
+  "graph_provenance": "myciel: Mycielski construction (DIMACS numbering); G(n,0.2): random_graph(n, 0.2, seed) with seeds 1, 2, 3"
+}

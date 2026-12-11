@@ -1,0 +1,2 @@
+# Optional for regenerating charts. The GUI, tests and CSV/JSON runs use the standard library.
+matplotlib==3.10.8
